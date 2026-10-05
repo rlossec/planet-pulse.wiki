@@ -2,9 +2,9 @@
 
 ## Architecture & Stack
 
-Frontend : Native JS
-Backend : Java 25
-Database : PostgreSQL 18
+* Frontend : Native JS
+* Backend : Java 25
+* Database : PostgreSQL 18
 
 ## Developper guide 
 
