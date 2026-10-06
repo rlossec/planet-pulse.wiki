@@ -69,10 +69,10 @@ Database is PostgreSQL 18, and must be set up using scripts
 - [ ] Branching strategy
 - [ ] Creating a feature
 - [x] Commit conventions
-- [ ] Pull requests
+- [x] Pull requests
 - [ ] Code review
 
-## Modelling
+## 4.1. Modelling
 
 After you took an PO issue, create an new issue labelled `dev`, with same name suffixe by tasks.
 Analyze the selected po issue, and talk with PO to clarify Business rules.
@@ -81,11 +81,11 @@ Next you can create the Merise MCD.
 You can work on zoning
 Next you can create the wireframes.
 
-## Branch strategy
+## 4.2. Branch strategy
 
 Gi flow
 
-## Commit Conventions
+## 4.3. Commit Conventions
 
 Commit messages must follow this format:
 
@@ -117,7 +117,7 @@ Commit messages must follow this format:
 
 :warning: Include the issue number (`#<issue_number>`) whenever the commit is related to an issue.
 
-## Branching Workflow
+## 4.4. Branching Workflow
 
 Follow this workflow when developing a new feature:
 
