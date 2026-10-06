@@ -93,32 +93,20 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 
 ## 4.1. Modelling
 
-The modelling process follows these steps:
+## 4.1. Modelling
+
+The modelling process is divided into the following steps:
 
 1. Take a Product Owner issue.
 2. Create a development sub-issue.
 3. Analyse the Product Owner issue.
-4. Write TODO list with acceptation criteria.
-5. Clarify and document the business rules.
-6. Create the data dictionary.
-7. Create the Merise MCD.
-8. Create the zoning.
-9. Create the wireframes.
+4. Write and validate the business rules.
+5. Create the data dictionary.
+6. Create the Merise MCD.
+7. Create the zoning.
+8. Create the wireframes.
 
-### Detailed Process
-
-After taking a Product Owner issue:
-
-1. Create a new sub-issue linked to the Product Owner issue.
-2. Label the sub-issue `dev`.
-3. Use the same name as the Product Owner issue, with a task-specific suffix.
-4. Analyse the selected Product Owner issue.
-5. Discuss the requirements with the Product Owner and clarify any uncertainties.
-6. Write and validate the business rules.
-7. Once the business rules are sufficiently clear, create the data dictionary.
-8. Create the Merise MCD based on the validated business rules.
-9. Create the zoning to define the main areas and organisation of the interface.
-10. Create the wireframes.
+[Detailled process]()
 
 The development should start only after the requirements and modelling elements necessary for the task have been sufficiently clarified.
 
@@ -196,6 +184,8 @@ The reviewer may:
 - suggest improvements when they are relevant to the task.
 
 Everyone involved in the review should make an effort to explain their opinion clearly and support their suggestions with precise arguments.
+
+Once the PR is merged : delete the feature branch.
 
 # 5. Coding Guidelines
 
