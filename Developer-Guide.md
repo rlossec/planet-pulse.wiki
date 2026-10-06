@@ -1,12 +1,13 @@
 # 1. Introduction
 
-## Objective
+## Contexte
 
-The startup PlanetPulse you are working at, as a Software Developer apprentice, is specialising in ecology and environmental monitoring, the company wants to develop a web application to track various environmental indicators by country, such as CO₂ emissions.
+PlanetPulse is a startup specialising in ecology and environmental monitoring. The company wants to develop a web application to track various environmental indicators by country, such as CO₂ emissions.
 
-You and your team are tasked with designing a functional prototype of this web application; implement, test and deploy it for a presentation of the product to investors.
+The mission is designing a functional prototype of this web application, implementing, testing, and deploying it for a product presentation to investors.
 
 ## Project Arborescence
+
 ```text
 ├── README.md
 ├── .gitignore
@@ -22,13 +23,13 @@ You and your team are tasked with designing a functional prototype of this web a
 │       └── test/java/co/planetpulse/                     # Same arborescence
 ├── frontend/
 │   ├── index.html
-│   ├── indicators.html                                   # 1 HTML page (MPA)
+│   ├── indicators.html                                   # MPA page example
 │   ├── css/
 │   │   └── app.css
 │   └── js/
 │       ├── pages/
-│       │   └── indicators-page.js            # 1 css file by page
-│       ├── components/                       # Web Component
+│       │   └── indicators-page.js            # CSS file by page
+│       ├── components/                       # Web Components
 │       │   ├── app-navbar.js
 │       │   └── indicators-table.js 
 │       └── utils/
@@ -36,28 +37,41 @@ You and your team are tasked with designing a functional prototype of this web a
 ├── database/
 └── docs/
     ├── mcd/
-    └── excalidraw/                           # drafts 
+    └── excalidraw/                           # Draft  diagrams
 ```
 
 ## Documentation
 
-In docs and in the code : javadoc
+Documentation should be maintained both in the project documentation and directly in the code when appropriate.
+
+Java code should be documented using Javadoc when the purpose or behaviour of a class, method, or public API is not self-explanatory.
 
 # 2. Configuration
 
-- Backend : 
-  * Java 25
-  * Spring Boot 4.1.1.
-  * Maven 3.3.4.
-- Frontend :
-  * Native Javascript
-  * Hybrid MPA/CSR approach
-  * Web Components and modules
-  * Web UI mandatory libraries: Bootstrap, Bootstrap Icons ans Google Fonts (latest versions)
-- Database : PostgreSQL 18
+## Backend
 
-Tools : 
-- IDEA Intellij IDE
+- Java 25
+- Spring Boot 4.1.1
+- Maven 3.3.4
+
+## Frontend
+
+- Native JavaScript
+- Hybrid MPA/CSR approach
+- JavaScript modules and Web Components
+- Mandatory UI libraries:
+    - Bootstrap
+    - Bootstrap Icons
+    - Google Fonts
+- Use the latest available versions of the required frontend libraries.
+
+## Database
+
+- PostgreSQL 18
+
+## Development Tools
+
+- IntelliJ IDEA
 - Postman
 
 # 3. Getting started
@@ -79,32 +93,44 @@ Tools :
 
 ## 4.1. Modelling
 
-1. Take a subissue
-2. Create the subissue
-3. Analyze the po issue
-4. Write the business rules
-5. Create data dctionnary
-6. Create Merise MCD
-7. Create Zoning
-8. Create Wireframes
+The modelling process follows these steps:
 
-Detailed step : 
-After you took an PO issue, create an new issue :
-- sub issue of the given PO issue 
-- labelled `dev`,
-- with same name suffixe by tasks
-Analyze the selected po issue, and talk with PO to clarify Business rules.
-Write the business rules
-Once, you are confident in the business rules, create the data dictionnary.
-Next you can create the Merise MCD.
-You can work on zoning
-Next you can create the wireframes.
+1. Take a Product Owner issue.
+2. Create a development sub-issue.
+3. Analyse the Product Owner issue.
+4. Clarify and document the business rules.
+5. Create the data dictionary.
+6. Create the Merise MCD.
+7. Create the zoning.
+8. Create the wireframes.
 
+### Detailed Process
 
+After taking a Product Owner issue:
 
-## 4.2. Branch strategy
+1. Create a new sub-issue linked to the Product Owner issue.
+2. Label the sub-issue `dev`.
+3. Use the same name as the Product Owner issue, with a task-specific suffix.
+4. Analyse the selected Product Owner issue.
+5. Discuss the requirements with the Product Owner and clarify any uncertainties.
+6. Write and validate the business rules.
+7. Once the business rules are sufficiently clear, create the data dictionary.
+8. Create the Merise MCD based on the validated business rules.
+9. Create the zoning to define the main areas and organisation of the interface.
+10. Create the wireframes.
 
-Git flow
+The development should start only after the requirements and modelling elements necessary for the task have been sufficiently clarified.
+
+## 4.2. Branch Strategy
+
+The project follows a Git Flow-inspired branching strategy.
+
+The main development branches are:
+
+- `develop`: integration branch for completed development work.
+- `integration`: branch used to integrate and validate the current development state.
+
+Feature branches are created from `develop`.
 
 ## 4.3. Commit Conventions
 
@@ -136,7 +162,7 @@ Commit messages must follow this format:
 [scripts] Add database setup script #7
 ```
 
-:warning: Include the issue number (`#<issue_number>`) whenever the commit is related to an issue.
+> :warning: Include the issue number (`#<issue_number>`) whenever the commit is related to an issue.
 
 ## 4.4. Branching Workflow
 
@@ -149,16 +175,26 @@ Follow this workflow when developing a new feature:
 
 ## 4.5. Pull request & Code Review
 
-Template Pull Request :
+A Pull Request should include enough information for another developer to understand what was changed and how the changes were validated.
+
+### Pull Request Template
 
 ```
-
+<!-- Pull request template goes here -->
 ```
 
-The one who made the PR, can't be the one who review it.
+The developer who creates a Pull Request cannot be the reviewer of that same Pull Request.
 
-A review, is a chat with the PR developper and its reviewer. The reviewer can ask about precision, revision if the code principles are not respected.
-Chacun doit faire l'effort d'argumenter son avis et d'être précis dans son argumentation.
+A code review is a discussion between the developer who created the Pull Request and the reviewer.
+
+The reviewer may:
+
+- ask for clarification;
+- point out potential issues;
+- request changes when project conventions or coding principles are not respected;
+- suggest improvements when they are relevant to the task.
+
+Everyone involved in the review should make an effort to explain their opinion clearly and support their suggestions with precise arguments.
 
 # 5. Coding Guidelines
 
