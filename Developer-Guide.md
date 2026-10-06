@@ -139,7 +139,6 @@ Follow this workflow when developing a new feature:
 
 ### General 
 
-No Magic numbers !
 Constantes : UPPER_SNAKE_CASE
 
 ### Java
@@ -149,8 +148,6 @@ Constantes : UPPER_SNAKE_CASE
 Classes : PascalCase
 function/methods/variabes : camelCase
 
-
-
 ### Javascript
 
 files and directory in kebab-case
@@ -159,8 +156,16 @@ Classes	: PascalCase
 
 ## Architecture principles
 
-API : RESTful principles
+### Good practices
+
+No Magic numbers !
+
+### API
+
+RESTful principles
 
 # 6 Testing
 
 # 7 Database
+
+Scripts to initiate the database and the tables
