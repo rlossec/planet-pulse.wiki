@@ -106,7 +106,7 @@ The modelling process is divided into the following steps:
 7. Create the zoning.
 8. Create the wireframes.
 
-[Detailled process]()
+[Detailled process](https://github.com/rlossec/planet-pulse/wiki/Modelling-Detailed-Process)
 
 The development should start only after the requirements and modelling elements necessary for the task have been sufficiently clarified.
 
