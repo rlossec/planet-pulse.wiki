@@ -11,7 +11,7 @@ Create a new sub-issue linked to the selected Product Owner issue.
 The sub-issue must:
 
 - be labelled `dev`;
-- keep the same name as the Product Owner issue, with a task-specific suffix.
+- keep the same name as the Product Owner issue, with the addition word `tasks`
 
 ## 3. Analyse the Product Owner issue
 
