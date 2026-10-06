@@ -79,12 +79,28 @@ Tools :
 
 ## 4.1. Modelling
 
-After you took an PO issue, create an new issue labelled `dev`, with same name suffixe by tasks.
+1. Take a subissue
+2. Create the subissue
+3. Analyze the po issue
+4. Write the business rules
+5. Create data dctionnary
+6. Create Merise MCD
+7. Create Zoning
+8. Create Wireframes
+
+Detailed step : 
+After you took an PO issue, create an new issue :
+- sub issue of the given PO issue 
+- labelled `dev`,
+- with same name suffixe by tasks
 Analyze the selected po issue, and talk with PO to clarify Business rules.
+Write the business rules
 Once, you are confident in the business rules, create the data dictionnary.
 Next you can create the Merise MCD.
 You can work on zoning
 Next you can create the wireframes.
+
+
 
 ## 4.2. Branch strategy
 
