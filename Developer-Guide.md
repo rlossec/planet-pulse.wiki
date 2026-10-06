@@ -206,34 +206,71 @@ Everyone involved in the review should make an effort to explain their opinion c
 
 ## Naming conventions
 
-### General 
+### General
 
-Constantes : UPPER_SNAKE_CASE
-The UI is in English
-The code is in English
+- Constants use `UPPER_SNAKE_CASE`.
+- The user interface is written in English.
+- Source code is written in English.
+- Names should be explicit and meaningful rather than abbreviated.
 
 ### Java
 
-1 file each class, with the same name
+- One public class per file.
+- The file name must match the class name.
+- Classes use `PascalCase`.
+- Methods and variables use `camelCase`.
 
-Classes : PascalCase
-function/methods/variabes : camelCase
+Examples:
 
-### Javascript
+```
+public class UserService {
 
-files and directory in kebab-case
-function/methods/variabes :	camelCase
-Classes	: PascalCase
+    private static final int MAX_RETRY_COUNT = 3;
+
+    public User findUserById(Long userId) {
+        // ...
+    }
+}
+```
+
+### JavaScript
+
+- Files and directories use `kebab-case`.
+- Classes use `PascalCase`.
+- Functions, methods, and variables use `camelCase`.
+
+Examples:
+
+```
+indicators-page.js
+indicators-table.js
+api-client.js
+```
+
+```
+class IndicatorsTable {
+    // ...
+}
+
+function loadIndicators() {
+    // ...
+}
+```
 
 ## Architecture principles
 
-### Good practices
+### General Practices
 
-No Magic numbers !
+- Avoid magic numbers and magic strings. Use named constants when a value has a specific meaning.
+- Keep each component responsible for a clear purpose.
+- Prefer simple and readable solutions over unnecessary complexity.
+- Keep business logic separate from presentation and infrastructure concerns.
 
 ### API
 
-RESTful principles
+The API should follow RESTful principles.
+
+Endpoints should use meaningful resource names and appropriate HTTP methods and status codes.
 
 # 6 Testing
 
