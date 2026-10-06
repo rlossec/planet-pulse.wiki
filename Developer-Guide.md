@@ -45,14 +45,20 @@ In docs and in the code : javadoc
 
 # 2. Configuration
 
-Java 25
+- Backend : 
+  * Java 25
+  * Spring Boot 4.1.1.
+  * Maven 3.3.4.
+- Frontend :
+  * Native Javascript
+  * Hybrid MPA/CSR approach
+  * Web Components and modules
+  * Web UI mandatory libraries: Bootstrap, Bootstrap Icons ans Google Fonts (latest versions)
+- Database : PostgreSQL 18
 
-The Web UI must be implemented in native JavaScript with an hybrid MPA/CSR approach, using Web Components and modules
-Web UI mandatory libraries: Bootstrap, Bootstrap Icons ans Google Fonts (latest versions)
-The UI is in English
-Backend must be implemented in Java latest LTS with Spring boot + Maven latest stable versions and any required starter to meet the needs
-Database is PostgreSQL 18, and must be set up using scripts
-
+Tools : 
+- IDEA Intellij IDE
+- Postman
 
 # 3. Getting started
 
@@ -64,13 +70,12 @@ Database is PostgreSQL 18, and must be set up using scripts
 
 # 4. Development workflow
 
-
-- [ ] Modeling
-- [ ] Branching strategy
-- [ ] Creating a feature
+- [x] Modeling
+- [x] Branching strategy
 - [x] Commit conventions
+- [x] Branching Workflow
 - [x] Pull requests
-- [ ] Code review
+- [x] PR & Code review
 
 ## 4.1. Modelling
 
@@ -126,6 +131,18 @@ Follow this workflow when developing a new feature:
 3. **Merge the feature branch** into `develop` once the feature is complete and validated.
 4. **Open a Pull Request** from `develop` to `integration` to integrate the changes.
 
+## 4.5. Pull request & Code Review
+
+Template Pull Request :
+
+```
+
+```
+
+The one who made the PR, can't be the one who review it.
+
+A review, is a chat with the PR developper and its reviewer. The reviewer can ask about precision, revision if the code principles are not respected.
+Chacun doit faire l'effort d'argumenter son avis et d'être précis dans son argumentation.
 
 # 5. Coding Guidelines
 
@@ -140,6 +157,8 @@ Follow this workflow when developing a new feature:
 ### General 
 
 Constantes : UPPER_SNAKE_CASE
+The UI is in English
+The code is in English
 
 ### Java
 
