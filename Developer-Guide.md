@@ -64,13 +64,26 @@ Database is PostgreSQL 18, and must be set up using scripts
 
 # 4. Development workflow
 
+
+- [ ] Modeling
 - [ ] Branching strategy
 - [ ] Creating a feature
 - [x] Commit conventions
 - [ ] Pull requests
 - [ ] Code review
 
+## Modelling
+
+After you took an PO issue, create an new issue labelled `dev`, with same name suffixe by tasks.
+Analyze the selected po issue, and talk with PO to clarify Business rules.
+Once, you are confident in the business rules, create the data dictionnary.
+Next you can create the Merise MCD.
+You can work on zoning
+Next you can create the wireframes.
+
 ## Branch strategy
+
+Gi flow
 
 ## Commit Conventions
 
@@ -102,7 +115,7 @@ Commit messages must follow this format:
 [scripts] Add database setup script #7
 ```
 
-Include the issue number (`#<issue_number>`) whenever the commit is related to an issue.
+:warning: Include the issue number (`#<issue_number>`) whenever the commit is related to an issue.
 
 ## Branching Workflow
 
@@ -121,6 +134,32 @@ Follow this workflow when developing a new feature:
 - [ ] Architecture principles
 - [ ] Error handling
 - [ ] Documentation
+
+## Naming conventions
+
+### General 
+
+No Magic numbers !
+Constantes : UPPER_SNAKE_CASE
+
+### Java
+
+1 file each class, with the same name
+
+Classes : PascalCase
+function/methods/variabes : camelCase
+
+
+
+### Javascript
+
+files and directory in kebab-case
+function/methods/variabes :	camelCase
+Classes	: PascalCase
+
+## Architecture principles
+
+API : RESTful principles
 
 # 6 Testing
 
