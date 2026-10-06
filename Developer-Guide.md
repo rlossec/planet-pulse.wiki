@@ -88,7 +88,7 @@ Next you can create the wireframes.
 
 ## 4.2. Branch strategy
 
-Gi flow
+Git flow
 
 ## 4.3. Commit Conventions
 
