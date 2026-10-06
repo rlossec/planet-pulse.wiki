@@ -98,11 +98,12 @@ The modelling process follows these steps:
 1. Take a Product Owner issue.
 2. Create a development sub-issue.
 3. Analyse the Product Owner issue.
-4. Clarify and document the business rules.
-5. Create the data dictionary.
-6. Create the Merise MCD.
-7. Create the zoning.
-8. Create the wireframes.
+4. Write TODO list with acceptation criteria.
+5. Clarify and document the business rules.
+6. Create the data dictionary.
+7. Create the Merise MCD.
+8. Create the zoning.
+9. Create the wireframes.
 
 ### Detailed Process
 
