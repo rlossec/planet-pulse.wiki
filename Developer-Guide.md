@@ -84,7 +84,7 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 
 # 4. Development workflow
 
-- [x] Modeling
+- [x] Modelling
 - [x] Branching strategy
 - [x] Commit conventions
 - [x] Branching Workflow
