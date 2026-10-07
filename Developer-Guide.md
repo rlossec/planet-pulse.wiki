@@ -93,7 +93,7 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 
 ## 4.1. Modelling
 
-The modelling process is divided into the following steps:
+The modelling process is divided into the following steps, order for guidance purposes only :
 
 1. Take a Product Owner issue.
 2. Create a development sub-issue.
