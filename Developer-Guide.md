@@ -52,7 +52,7 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 
 - Java 25
 - Spring Boot 4.1.1
-- Maven 3.3.4
+- Maven 3.9.16
 
 ## Frontend
 
