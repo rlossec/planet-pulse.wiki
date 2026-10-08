@@ -27,13 +27,16 @@ The mission is designing a functional prototype of this web application, impleme
 │   │   └── app.css
 │   └── js/
 │       ├── pages/
-│       │   └── Indicator            # CSS file by page
+│       │   └── indicator/            # each page is a folder and contain 3 files (html, css, js)
 │       |       └── Indicator.js
 |       |       └── Indicator.html
-|       |       └── Indicator.css            # CSS file by page
-│       ├── components/                       # Web Components
-│       │   ├── app-navbar.js
-│       │   └── indicators-table.js 
+|       |       └── Indicator.css           
+│       ├── components/               # each component is a folder and contain 3 files (html, css, js)
+│       │   ├── app-navbar/
+│       │   └── indicator-table
+│       |       └── IndicatorTable.js
+|       |       └── IndicatorTable.html
+|       |       └── IndicatorTable.css 
 │       └── utils/
 │           └── api.js
 ├── database/
