@@ -4,11 +4,6 @@
 2. Add to the environment variables in PATH, the path to the bin in the downloaded binary folder.
 3. Next test if its correctly installed with : `mvn -v`
 
-## Commandes
-
-- `mvn package`
-- `mvnw validate`
-
 ## Maven Phases
 
 Although hardly a comprehensive list, these are the most common default lifecycle phases executed.
