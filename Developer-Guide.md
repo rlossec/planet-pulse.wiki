@@ -23,12 +23,14 @@ The mission is designing a functional prototype of this web application, impleme
 │       └── test/java/co/planetpulse/                     # Same arborescence
 ├── frontend/
 │   ├── index.html
-│   ├── indicators.html                                   # MPA page example
 │   ├── css/
 │   │   └── app.css
 │   └── js/
 │       ├── pages/
-│       │   └── indicators-page.js            # CSS file by page
+│       │   └── Indicator            # CSS file by page
+│       |       └── Indicator.js
+|       |       └── Indicator.html
+|       |       └── Indicator.css            # CSS file by page
 │       ├── components/                       # Web Components
 │       │   ├── app-navbar.js
 │       │   └── indicators-table.js 
