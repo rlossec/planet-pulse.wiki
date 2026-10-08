@@ -33,7 +33,7 @@ The mission is designing a functional prototype of this web application, impleme
 |       |       └── Indicator.css           
 │       ├── components/               # each component is a folder and contain 3 files (html, css, js)
 │       │   ├── app-navbar/
-│       │   └── indicator-table
+│       │   └── indicator-table/
 │       |       └── IndicatorTable.js
 |       |       └── IndicatorTable.html
 |       |       └── IndicatorTable.css 
