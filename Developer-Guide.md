@@ -173,7 +173,24 @@ A Pull Request should include enough information for another developer to unders
 ### Pull Request Template
 
 ```
-<!-- Pull request template goes here -->
+## Description
+
+Description of the modifications
+
+## Changes
+
+- Add ****
+- Refactor ***
+
+## Checklist
+
+- [ ] Code follows project conventions
+- [ ] Documentation updated
+- [ ] No unrelated changes included
+
+## Related issue
+
+Closes #<issue_number> 
 ```
 
 The developer who creates a Pull Request cannot be the reviewer of that same Pull Request.
