@@ -6,6 +6,8 @@ It supports collaboration across the team by documenting business rules, technic
 
 ## Project Overview
 
+- [Lien](https://github.com/rlossec/planet-pulse/wiki/0.-Project-Overview)
+
 ### Project Arborescence
 
 ```text
