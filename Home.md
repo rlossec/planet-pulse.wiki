@@ -13,3 +13,18 @@ This wiki is the central reference for the Planet Pulse project, covering the en
 - [Developer Guide](https://github.com/rlossec/planet-pulse/wiki/Developer-Guide)
 
 
+## Progression
+
+Feature in development : 
+- Import data #16 : Raphaël
+- Add indicator #19 : Thibaut
+- Add Monitoring note : Rayann
+- Header : Raphaël
+- Graphic Chart : Rayann
+- Module de Validation : Thibaut
+- i18n : Raphaël
+
+
+
+
+
