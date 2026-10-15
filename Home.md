@@ -2,7 +2,9 @@
 
 This wiki is the central reference for the Planet Pulse project, covering the entire development lifecycle, from requirements gathering and data modeling to implementation, testing, and production deployment.
 
-- [Project Overview](https://github.com/rlossec/planet-pulse/wiki/0.-Project-Overview)
+- [Project Overview](#project-overview)
+- [Current issues](#current-issues)
+
 - [1. Data Modeling](https://github.com/rlossec/planet-pulse/wiki/1.-Data-Modeling)
 - [2. Design](https://github.com/rlossec/planet-pulse/wiki/2.-Design)
 - [3. Development & Contribution](#03--development--contribution)
