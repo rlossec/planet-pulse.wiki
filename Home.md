@@ -10,6 +10,6 @@ This wiki is the central reference for the Planet Pulse project, covering the en
 - [5. Deployment & Operations](#05--deployment--operations)
 - [6. Project Management & Collaboration](#06--project-management--collaboration)
 
-- [Developer Guide]
+- [Developer Guide](https://github.com/rlossec/planet-pulse/wiki/Developer-Guide)
 
 
