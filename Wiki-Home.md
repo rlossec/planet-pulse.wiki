@@ -4,54 +4,10 @@ This wiki is the central reference for the Planet Pulse project, covering the en
 
 It supports collaboration across the team by documenting business rules, technical decisions, development practices, and operational procedures.
 
-## Project Overview
-
-- [Lien](https://github.com/rlossec/planet-pulse/wiki/0.-Project-Overview)
-
-### Project Arborescence
-
-```text
-├── README.md
-├── .gitignore
-├── backend/
-│   ├── pom.xml
-│   ├── mvnw, mvnw.cmd, .mvn/
-│   └── src/
-│       ├── main/
-│       │   ├── java/co/simplon/planetpulse/
-│       │   │   ├── PlanetPulseApplication.java           # Entry point
-│       │   └── resources/
-│       │       └── application.properties
-│       └── test/java/co/planetpulse/                     # Same arborescence
-├── frontend/
-│   ├── index.html
-│   ├── css/
-│   │   └── app.css
-│   └── js/
-│       ├── pages/
-│       │   └── indicator/            # each page is a folder and contain 3 files (html, css, js)
-│       |       └── Indicator.js
-|       |       └── Indicator.html
-|       |       └── Indicator.css           
-│       ├── components/               # each component is a folder and contain 3 files (html, css, js)
-│       │   ├── app-navbar/
-│       │   └── indicator-table/
-│       |       └── IndicatorTable.js
-|       |       └── IndicatorTable.html
-|       |       └── IndicatorTable.css 
-│       └── utils/
-│           └── api.js
-├── database/
-└── docs/
-    ├── mcd/
-    └── excalidraw/                           # Draft  diagrams
-```
-
-## 0. Project Overview
-Project context, scope, glossary, and technology stack.
+[Project Overview](https://github.com/rlossec/planet-pulse/wiki/0.-Project-Overview)
 
 ## 1. Requirements & Data Modeling
-Requirements gathering, business rules, data dictionary, and data modeling using the Merise methodology (MCD, MLD, MPD).
+Business rules, data dictionary, and data modeling using the Merise methodology (MCD, MLD, MPD).
 
 ## 2. Architecture & Design
 System architecture, backend and frontend design, API contracts, security, and architectural decisions.
