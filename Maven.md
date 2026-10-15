@@ -1,6 +1,6 @@
  ## Installation
 
-1. Download Maven 3.9.16: [here](https://maven.apache.org/download.cgi#Maven39x)
+1. Download Maven 3.10.0: [here](https://maven.apache.org/download.cgi#Maven39x)
 2. Add to the environment variables in PATH, the path to the bin in the downloaded binary folder.
 3. Next test if its correctly installed with : `mvn -v`
 
