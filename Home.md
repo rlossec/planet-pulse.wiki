@@ -45,8 +45,6 @@ The following issues are currently being worked on.
 | [Header #37](https://github.com/rlossec/planet-pulse/issues/37) | Raphaël |
 | [Internationalization (i18n) #33](https://github.com/rlossec/planet-pulse/issues/33) | Raphaël |
 
-*This list should be kept up to date as issues progress. The issue tracker remains the source of truth for status, priorities, and acceptance criteria.*
-
 ## Documentation
 
 Project documentation should be maintained in the wiki and, where appropriate, directly alongside the source code.
