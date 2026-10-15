@@ -12,7 +12,6 @@ It documents the project's requirements, design decisions, development practices
 - [Project Overview](#project-overview)
 - [Current Development Issues](#current-development-issues)
 - [Documentation](#documentation)
-  - [Code Documentation](#code-documentation)
 - [Technical Stack](#technical-stack)
 - [Wiki Sections](#wiki-sections)
 - [Quick Links](#quick-links)
