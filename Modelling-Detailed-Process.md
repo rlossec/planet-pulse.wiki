@@ -40,18 +40,18 @@ Create the Merise Conceptual Data Model (MCD) based on the validated business ru
 The MCD should represent the main entities, their attributes, and their relationships.
 The MCD can be create by Looping software.
 
-## 8. Create the MLD
+## 7. Create the MLD
 
 If you used Looping for the MCD, you can convert it into the MLD. Next make sure there is no ambiguity between the properties names.
 Add Postgres data types
 
-## 7. Create the zoning
+## 8. Create the zoning
 
 Define the main areas of the user interface and organise the content into logical sections.
 
 The zoning provides a structural view of the interface before creating the detailed wireframes.
 
-## 8. Create the wireframes
+## 9. Create the wireframes
 
 Create the wireframes based on the validated requirements and zoning.
 
