@@ -38,8 +38,8 @@ The following issues are currently being worked on.
 
 | Issue | Assignee |
 |---|---|
-| Add Monitoring Note #27 | Rayann |
-| Graphic Chart #34 | Rayann |
+| [Add Monitoring Note #27](https://github.com/rlossec/planet-pulse/issues/27) | Rayann |
+| [Graphic Chart #34](https://github.com/rlossec/planet-pulse/issues/34) | Rayann |
 | [Validation Module #39](https://github.com/rlossec/planet-pulse/issues/39) | Thibaut |
 | [Add Indicator #19](https://github.com/rlossec/planet-pulse/issues/19) | Thibaut |
 | [Import Data #16](https://github.com/rlossec/planet-pulse/issues/16) | Raphaël |
