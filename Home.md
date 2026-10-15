@@ -4,7 +4,7 @@ This wiki is the central reference for the Planet Pulse project, covering the en
 
 - [Project Overview](https://github.com/rlossec/planet-pulse/wiki/0.-Project-Overview)
 - [1. Data Modeling](#01--data-modeling)
-- [2. Design](#02--design)
+- [2. Design](https://github.com/rlossec/planet-pulse/wiki/2.-Design)
 - [3. Development & Contribution](#03--development--contribution)
 - [4. Testing & Quality](#04--testing--quality)
 - [5. Deployment & Operations](#05--deployment--operations)
