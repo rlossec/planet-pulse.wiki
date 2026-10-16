@@ -20,3 +20,7 @@ Although hardly a comprehensive list, these are the most common default lifecycl
 There are two other Maven lifecycles of note beyond the default list above. They are
 * `clean`: cleans up artifacts created by prior builds
 * `site` : generates site documentation for this project
+
+## Dependencies
+
+- `spring-boot-maven-plugin` : Build Jar archive (nested)
