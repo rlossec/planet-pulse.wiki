@@ -23,4 +23,11 @@ There are two other Maven lifecycles of note beyond the default list above. They
 
 ## Dependencies
 
-- `spring-boot-maven-plugin` : Build Jar archive (nested)
+### Basics
+
+1. `spring-boot-starter-webmvc` : Spring MVC.
+
+### Dev dependencies 
+
+1. `spring-boot-maven-plugin` : Build Jar archive (nested)
+2. `spring-boot-starter-webmvc-test`
