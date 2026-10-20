@@ -143,6 +143,7 @@ Commit messages must follow this format:
 | `scripts`  | Scripts and automation                  |
 | `docs`     | Documentation updates                   |
 | `test`     | Tests and test-related changes          |
+| `general`  | General app changes                     |
 
 ### Examples
 
