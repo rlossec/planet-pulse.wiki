@@ -1,4 +1,3 @@
-
 # Planet Pulse Wiki
 
 Welcome to the Planet Pulse project wiki.
