@@ -1,10 +1,4 @@
-# 1. Introduction
-
-## Contexte
-
-PlanetPulse is a startup specialising in ecology and environmental monitoring. The company wants to develop a web application to track various environmental indicators by country, such as CO₂ emissions.
-
-The mission is designing a functional prototype of this web application, implementing, testing, and deploying it for a product presentation to investors.
+# Developper Guide
 
 ## Project Arborescence
 
@@ -21,33 +15,31 @@ The mission is designing a functional prototype of this web application, impleme
 │       │   └── resources/
 │       │       └── application.properties
 │       └── test/java/co/planetpulse/                     # Same arborescence
+├── database/
+│       ├── scripts/
+│       └── sql/
+└── docs/
 ├── frontend/
-│   ├── index.html
+│   ├── folder_to_build_uri
+│   ├── i18n
 │   ├── css/
 │   │   └── app.css
-│   └── js/
-│       ├── pages/
-│       │   └── indicator/            # each page is a folder and contain 3 files (html, css, js)
-│       |       └── Indicator.js
-|       |       └── Indicator.html
-|       |       └── Indicator.css           
-│       ├── components/               # each component is a folder and contain 3 files (html, css, js)
-│       │   ├── app-navbar/
-│       │   └── indicator-table/
-│       |       └── IndicatorTable.js
-|       |       └── IndicatorTable.html
-|       |       └── IndicatorTable.css 
-│       └── utils/
-│           └── api.js
+│   ├── js/
+│   │   ├── pages/
+│   │   │   └── indicator/            # each page is a web component
+│   │   ├── components/
+│   │   │   ├── commons/
+│   │   │   └── indicators/
+│   │   │   └── services/
+│   │   └── utils/
+│   └── vendor/
 ├── database/
 └── docs/
-    ├── mcd/
-    └── excalidraw/                           # Draft  diagrams
 ```
 
 ## Documentation
 
-Documentation should be maintained both in the project documentation and directly in the code when appropriate.
+Documentation should be maintained both in the project documentation (README.md in folders) and directly in the code when appropriate.
 
 Java code should be documented using Javadoc when the purpose or behaviour of a class, method, or public API is not self-explanatory.
 
