@@ -6,6 +6,10 @@ This wiki is the central reference for the project, covering the entire developm
 
 It documents the project's requirements, design decisions, development practices, and operational procedures to support collaboration and ensure consistency across the team.
 
+Sources de données : 
+- World Bank Data
+- REST Countries 
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
