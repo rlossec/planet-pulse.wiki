@@ -6,9 +6,10 @@ This wiki is the central reference for the project, covering the entire developm
 
 It documents the project's requirements, design decisions, development practices, and operational procedures to support collaboration and ensure consistency across the team.
 
-Sources de données : 
+Sources de données :
+
 - World Bank Data
-- REST Countries 
+- REST Countries
 
 ## Table of Contents
 
@@ -38,15 +39,15 @@ The mission is to design, implement, test, and deploy a functional prototype for
 
 The following issues are currently being worked on.
 
-| Issue | Assignee |
-|---|---|
-| [Add Monitoring Note #27](https://github.com/rlossec/planet-pulse/issues/27) | Rayann |
-| [Graphic Chart #34](https://github.com/rlossec/planet-pulse/issues/34) | Rayann |
-| [Validation Module #39](https://github.com/rlossec/planet-pulse/issues/39) | Thibaut |
-| [Add Indicator #19](https://github.com/rlossec/planet-pulse/issues/19) | Thibaut |
-| [Import Data #16](https://github.com/rlossec/planet-pulse/issues/16) | Raphaël |
-| [Header #37](https://github.com/rlossec/planet-pulse/issues/37) | Raphaël |
-| [Internationalization (i18n) #33](https://github.com/rlossec/planet-pulse/issues/33) | Raphaël |
+| Issue                                                                                | Assignee |
+| ------------------------------------------------------------------------------------ | -------- |
+| [Add Monitoring Note #27](https://github.com/rlossec/planet-pulse/issues/27)         | Rayann   |
+| [Graphic Chart #34](https://github.com/rlossec/planet-pulse/issues/34)               | Rayann   |
+| [Validation Module #39](https://github.com/rlossec/planet-pulse/issues/39)           | Thibaut  |
+| [Add Indicator #19](https://github.com/rlossec/planet-pulse/issues/19)               | Thibaut  |
+| [Import Data #16](https://github.com/rlossec/planet-pulse/issues/16)                 | Raphaël  |
+| [Header #37](https://github.com/rlossec/planet-pulse/issues/37)                      | Raphaël  |
+| [Internationalization (i18n) #33](https://github.com/rlossec/planet-pulse/issues/33) | Raphaël  |
 
 ## Documentation
 
@@ -64,7 +65,7 @@ Documentation should focus on meaningful information, such as responsibilities, 
 
 - Java 25
 - Spring Boot 4.1.1
-- Maven 3.10.0
+- Maven 3.9.16 (Maven Wrapper)
 
 ### Frontend
 
@@ -91,12 +92,23 @@ Use the versions defined by the project configuration whenever available. Depend
 
 ## Wiki Sections
 
+New to the project? Read these pages in order:
+
+1. [Getting Started](https://github.com/rlossec/planet-pulse/wiki/Getting-Started): install and run the application
+2. [Architecture](https://github.com/rlossec/planet-pulse/wiki/Architecture): how the application is organised
+3. [Developer Guide](https://github.com/rlossec/planet-pulse/wiki/Developer-Guide): workflow and conventions
+
+Reference pages:
+
+- [API Endpoints](https://github.com/rlossec/planet-pulse/wiki/API-Endpoints)
+- [Maven & Dependencies](https://github.com/rlossec/planet-pulse/wiki/Understand-Dependencies-&-Maven)
+- [Detailed Modelling Process](https://github.com/rlossec/planet-pulse/wiki/Modelling-Detailed-Process)
 - [1. Data Modeling](https://github.com/rlossec/planet-pulse/wiki/1.-Data-Modeling)
 - [2. Design](https://github.com/rlossec/planet-pulse/wiki/2.-Design)
-- 3. Development & Contribution *(to be documented)*
-- 4. Testing & Quality *(to be documented)*
-- 5. Deployment & Operations *(to be documented)*
-- 6. Project Management & Collaboration *(to be documented)*
+- 3. Development & Contribution _(to be documented)_
+- 4. Testing & Quality _(to be documented)_
+- 5. Deployment & Operations _(to be documented)_
+- 6. Project Management & Collaboration _(to be documented)_
 
 ## Quick Links
 
