@@ -3,38 +3,38 @@
 ## Project Arborescence
 
 ```text
+planet-pulse/
 ├── README.md
-├── .gitignore
+├── .env.example                      # Copy to .env
 ├── backend/
 │   ├── pom.xml
-│   ├── mvnw, mvnw.cmd, .mvn/
+│   ├── mvnw, mvnw.cmd, .mvn/         # Maven Wrapper
 │   └── src/
 │       ├── main/
 │       │   ├── java/co/simplon/planetpulse/
-│       │   │   ├── PlanetPulseApplication.java           # Entry point
+│       │   │   └── PlanetPulseApplication.java   # Entry point
 │       │   └── resources/
 │       │       └── application.properties
-│       └── test/java/co/planetpulse/                     # Same arborescence
+│       └── test/
+│           ├── java/co/simplon/planetpulse/      # Same packages as main
+│           └── resources/mocks/
 ├── database/
-│       ├── scripts/
-│       └── sql/
-└── docs/
-├── frontend/
-│   ├── folder_to_build_uri
-│   ├── i18n
-│   ├── css/
-│   │   └── app.css
-│   ├── js/
-│   │   ├── pages/
-│   │   │   └── indicator/            # each page is a web component
-│   │   ├── components/
-│   │   │   ├── commons/
-│   │   │   └── indicators/
-│   │   │   └── services/
-│   │   └── utils/
-│   └── vendor/
-├── database/
-└── docs/
+│   ├── scripts/                      # Bash runners
+│   └── sql/                          # SQL files, grouped by feature
+├── docs/
+└── frontend/
+    ├── import-data/, indicators/...  # One folder per URL, with index.html
+    ├── assets/
+    ├── css/
+    ├── i18n/
+    ├── js/
+    │   ├── config.js                 # API base URL
+    │   ├── base/                     # Parent components and layout
+    │   ├── pages/                    # One web component per page
+    │   ├── components/               # Grouped by feature
+    │   ├── services/                 # API calls
+    │   └── utils/
+    └── vendor/                       # Bootstrap, Bootstrap Icons
 ```
 
 ## Documentation
@@ -49,7 +49,7 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 
 - Java 25
 - Spring Boot 4.1.1
-- Maven 3.10.0
+- Maven 3.9.16, provided by the Maven Wrapper (`mvnw`)
 - JDK : 25.0.4
 
 ## Frontend
@@ -58,9 +58,9 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 - Hybrid MPA/CSR approach
 - JavaScript modules and Web Components
 - Mandatory UI libraries:
-    - Bootstrap
-    - Bootstrap Icons
-    - Google Fonts
+  - Bootstrap
+  - Bootstrap Icons
+  - Google Fonts
 - Use the latest available versions of the required frontend libraries.
 
 ## Database
@@ -74,11 +74,7 @@ Java code should be documented using Javadoc when the purpose or behaviour of a 
 
 # 3. Getting started
 
-- [ ] Clone the repository
-- [ ] Install dependencies
-- [ ] Environment variables
-- [ ] Database setup
-- [ ] Run the application
+Follow [Getting Started](https://github.com/rlossec/planet-pulse/wiki/Getting-Started) to install and run the application: prerequisites, environment variables, database, backend, frontend and country import.
 
 # 4. Development workflow
 
@@ -127,15 +123,17 @@ Commit messages must follow this format:
 
 ### Categories
 
-| Category   | Description                             |
-| ---------- | --------------------------------------- |
-| `frontend` | Frontend-related changes                |
-| `backend`  | Backend-related changes                 |
-| `database` | Database schema, queries, or migrations |
-| `scripts`  | Scripts and automation                  |
-| `docs`     | Documentation updates                   |
-| `test`     | Tests and test-related changes          |
-| `general`  | General app changes                     |
+| Category      | Description                                   |
+| ------------- | --------------------------------------------- |
+| `frontend`    | Frontend-related changes                      |
+| `backend`     | Backend-related changes                       |
+| `database`    | Database schema, queries, or migrations       |
+| `scripts`     | Scripts and automation                        |
+| `docs`        | Documentation updates                         |
+| `test`        | Tests and test-related changes                |
+| `fix`         | Bug fix                                       |
+| `refactoring` | Code restructuring without changing behaviour |
+| `general`     | General app changes                           |
 
 ### Examples
 
@@ -146,6 +144,8 @@ Commit messages must follow this format:
 [database] Add users table #5
 [test] Add unit tests for authentication #15
 [scripts] Add database setup script #7
+[fix] Restore country lookup by ISO code #16
+[refactoring] Group indicator components by feature #19
 ```
 
 > :warning: Include the issue number (`#<issue_number>`) whenever the commit is related to an issue.
@@ -183,7 +183,7 @@ Description of the modifications
 
 ## Related issue
 
-Closes #<issue_number> 
+Closes #<issue_number>
 ```
 
 The developer who creates a Pull Request cannot be the reviewer of that same Pull Request.
@@ -240,17 +240,22 @@ public class UserService {
 
 ### JavaScript
 
-- Files and directories use `kebab-case`.
+- Files that define a web component use `PascalCase` and have the same name as the class.
+- All other files, and all directories, use `kebab-case`.
+- Custom element tags use `kebab-case` and contain at least one hyphen.
 - Classes use `PascalCase`.
 - Functions, methods, and variables use `camelCase`.
 
-Examples:
+| File                   | Content                                 | Convention   |
+| ---------------------- | --------------------------------------- | ------------ |
+| `IndicatorList.js`     | Web component `<indicator-list>`        | `PascalCase` |
+| `ImportDataPage.js`    | Page web component `<import-data-page>` | `PascalCase` |
+| `indicator-service.js` | API calls                               | `kebab-case` |
+| `form-validation.js`   | Shared functions                        | `kebab-case` |
 
-```
-indicators-page.js
-indicators-table.js
-api-client.js
-```
+> Some existing files do not follow this rule yet, such as `indicatorForm.js` (component) and `indicatorService.js` (service). Apply the rule to new files; existing files will be renamed separately.
+
+Examples:
 
 ```
 class IndicatorsTable {
@@ -277,8 +282,10 @@ The API should follow RESTful principles.
 
 Endpoints should use meaningful resource names and appropriate HTTP methods and status codes.
 
+Existing routes are listed in [API Endpoints](https://github.com/rlossec/planet-pulse/wiki/API-Endpoints).
+
 # 6 Testing
 
 # 7 Database
 
-Scripts to initiate the database and the tables
+The scripts that create the database and its tables are described in the [database README](https://github.com/rlossec/planet-pulse/blob/develop/database/README.md).
