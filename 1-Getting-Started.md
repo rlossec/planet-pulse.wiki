@@ -1,5 +1,3 @@
-# Getting Started
-
 This page takes you from an empty folder to a running application. Follow the steps in order.
 
 Run the commands from the repository root unless stated otherwise. On Windows, use **Git Bash**: the database scripts need it.
